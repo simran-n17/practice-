@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmer Sign Up</title>
+    <link rel="stylesheet" href="FarmerSignUp.css">
+    
+</head>
+<body>
+    <div class="bg-animation"></div>
+    <div class="container">
+        <h1>Farmer Sign Up</h1>
+        <form id="signup-form" action="hackathon.html" method="POST">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" required>
+
+            <label for="govtIdType"><font color="white">Government ID Type</font></label>
+            <select id="govtIdType" name="govtIdType" required>
+                <option value="aadhar">Aadhar Card</option>
+                <option value="pan">PAN Card</option>
+                <option value="drivingLicense">Driving License</option>
+            </select>
+
+            <label for="govtId"><font color="white">Government ID Number</font></label>
+            <input type="text" id="govtId" name="govtId" required>
+
+            <label for="verifyGovtId"><font color="white">Verify Phone Number</font></label>
+            <input type="text" id="verifyGovtId" name="verifyGovtId" required>
+
+            <button type="submit">Sign Up</button>
+        </form>
+        <div class="footer">
+            <font color="white">Already have an account? </font><a href="login1.html"><font color="white">Log In</font></a>
+        </div>
+    </div>
+    <script>
+        document.getElementById('signup-form').addEventListener('submit', function(event) {
+            event.preventDefault(); 
+
+            var username = document.getElementById('name').value;
+            alert('Welcome, ' + username + '!'); 
+            window.location.href = 'hackathon.html';
+        });
+    </script>
+</body>
+</html>
